@@ -11,22 +11,22 @@ That API call returns mulible JSON objekts with the following key schema: `id, n
 
 
 
-### Outlets
-## Mensa Griebnitzsee
+## Outlets
+### Mensa Griebnitzsee
 	
 	canteen_id = 62
 	
 alternate:
 	https://swp.webspeiseplan.de/menu
 
-## Ulfs Cafe
+### Ulfs Cafe
 	
 	canteen_id = 112
 	
 alternate: 
 	https://www.ulfscafe.de/
 
-## Campus Kitchen One
+### Campus Kitchen One
 	
 	canteen_id = 1717
 	
