@@ -1,7 +1,7 @@
 # API Endpoints
 ## Call Scheme:
 
-GET https://openmensa.org/canteens/{canteen_id}/days/{date}/meals HTTP/2.0
+GET https://openmensa.org/api/v2/canteens/{canteen_id}/days/{date}/meals HTTP/2.0
 
 ## Mensa Griebnitzsee
 	
