@@ -1,8 +1,17 @@
 # API Endpoints
 ## Call Scheme:
+The general API Endpoint is: `Endpoint: https://openmensa.org/api/v2`
+For some calls you have to provide a date in the fromat: `YYYY-MM-DD`
 
-GET https://openmensa.org/api/v2/canteens/{canteen_id}/days/{date}/meals HTTP/2.0
 
+
+## Api Calls 
+**Get meals from a date and Outlet**: `GET https://openmensa.org/api/v2/canteens/OUTLET_ID/days/YYYY-MM-DD/meals`
+That API call returns mulible JSON objekts with the following key schema: `id, name, category, notes, prices`. Prices is a list with the keys `students, employees, pupils, others` 
+
+
+
+### Outlets
 ## Mensa Griebnitzsee
 	
 	canteen_id = 62
@@ -19,7 +28,6 @@ alternate:
 
 ## Campus Kitchen One
 	
-1717
 	canteen_id = 1717
 	
 alternate: 
