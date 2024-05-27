@@ -40,11 +40,36 @@ Tests the API call with a valid URL. Asserts that the response from 'MWApiWrappe
 
 ## MWFrame Documentation
 
-### Class Methods
+### Instance Methods 
 
-### Instance Methods
+#### `initialize`
+
+This is a method that allows on instance creation assembling all the neccesary parts.
+
+#### `createFrame`
+
+It assembles all parts of the frame itself providing position, extend and other important information.
+
+#### `addText`
+
+This adds a TextMorph displaying the text Lunchtime as a placeholder for the actual meal information and adds it as PaneMorph.
 
 ### Tests
+
+#### `testContent`
+Tests that the Frame has Panemorphs, to make sure it has some sort of content.
+
+#### `testCorrectSubclass`
+Tests that the Frame as a class is the subclass of a PluggableSystemWindow as it sould be.
+
+#### `testCorrectTitle`
+Tests that the Frame has the right title, being "Mensa Widget".
+
+#### `testOpened`
+Tests the Frame one two things. First it test that is has been opened in the world and therefore visible. Secondly it test that it is opened and not collapsed on the side.
+
+#### `testSize`
+Tests that the Frame is not bigger initialy than the world it is in.
 
 ## MWMeals Documentation
 
