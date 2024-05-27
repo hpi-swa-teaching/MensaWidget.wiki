@@ -81,8 +81,37 @@ Tests that the Frame is not bigger initialy than the world it is in.
 
 ## MWCanteens Documentation
 
+### Instance Variables
+
+#### `id`
+The canteen id as a string correlation to the id at the endpoint.
+
+#### `name`
+The canteen name in german.
+
+#### `date`
+The date where the following meals for this canteen are available as a string in the format yyyy-mm-dd.
+
+#### `meals`
+A OrderedCollection of meals that are available aat the specified day at this canteen.
+
 ### Class Methods
+
+#### `canteenDict`
+Returns a dictionary with canteen id strings as keys and corresponding canteen name strings as values.
 
 ### Instance Methods
 
+#### `todaysMeals`
+Returns a Collection of CanteenObjects that are filled in with id, name, date and meals using the date of today and all in the dict, that is stored classside, canteenids. It works by unsing the MWParser and MWApiWrapper look there for more documentation.
+
 ### Tests
+
+#### `testSize`
+It test that the Collection returned by todaysMeals is equal to the size of the keys in the dict stored classside.
+
+#### `testCollectionClasses`
+It test that all objects in the Collection returned by todaysMeals are of the MWCanteen class.
+
+#### `testCollectionClasses`
+It test that all objects in the Collection returned by todaysMeals have data filled in an no field is nil.
