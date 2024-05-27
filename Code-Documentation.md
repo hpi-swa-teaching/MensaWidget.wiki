@@ -37,3 +37,27 @@ Tests the API call with a valid URL. Asserts that the response from 'MWApiWrappe
 ### Instance Methods
 
 ### Tests
+
+## MWFrame Documentation
+
+### Class Methods
+
+### Instance Methods
+
+### Tests
+
+## MWMeals Documentation
+
+### Class Methods
+
+### Instance Methods
+
+### Tests
+
+## MWCanteens Documentation
+
+### Class Methods
+
+### Instance Methods
+
+### Tests
