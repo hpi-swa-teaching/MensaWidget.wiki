@@ -50,7 +50,7 @@ It test that the Collection returned by todaysMeals is equal to the size of the 
 #### `testCollectionClasses`
 It test that all objects in the Collection returned by todaysMeals are of the MWCanteen class.
 
-#### `testCollectionClasses`
+#### `testCollectionValues`
 It test that all objects in the Collection returned by todaysMeals have data filled in an no field is nil.
 
 ## MWFrame Documentation
