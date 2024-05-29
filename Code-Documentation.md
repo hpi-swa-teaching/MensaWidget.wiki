@@ -26,9 +26,39 @@ Tests the API call with a valid URL. Asserts that the response from 'MWApiWrappe
 
 ### Class Methods
 
+#### 'put:in:'
+
+Translates the Dataset into a Json or multiple Jsons and reads the information provided into the instance of a given class. The function returns a list of instances of the provided class, as many as there are valid Json objects in the Dataset.
+
+#### 'set:on:from:'
+
+Sets a desired instance variable on any class instance from a dataset. If no data is provided for the given instance variable, nil ist the default value.
+
+#### 
+
 ### Instance Methods
 
 ### Tests
+
+#### 'testMWParserSetOnFromInvalidData'
+
+It tests that the 'MWParser' puts 'nil' in the instance variable fields that no data is provided for.
+
+#### 'testMWParserSetOnFromValidData'
+
+It tests that the 'MWParser' puts the correct values into the instance variables if data is provided.
+
+#### 'testMWParserSetOnFromValidExtensiveData'
+
+It tests that the 'MWParser' ignores any additional properties in datasets.
+
+#### 'testMWParserWithMultipleJSONObjects'
+
+It tests that the MWParser correctly returns two class instances with the correct instance variables for multiple provided JSON objects.
+
+#### 'testMWParserWithOneJSONObject'
+
+It tests that the MWParser correctly returns a class instance with the values provided by the data put into the instance variables.
 
 ## MWDataGettingWrapper Documentation
 
