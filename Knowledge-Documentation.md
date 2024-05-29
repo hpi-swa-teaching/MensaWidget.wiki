@@ -32,6 +32,14 @@ alternate:
 #### Campus Kitchen One
 	
 	canteen_id = 1717
+
+#### Mensa Filmuni
+	
+	canteen_id = 1222
+
+#### Schraders Bistro
+	
+	canteen_id = ???
 	
 alternate: 
 https://www.campus-kitchen-one.de/
