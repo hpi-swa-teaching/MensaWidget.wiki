@@ -26,7 +26,7 @@ Tests the API call with a valid URL. Asserts that the response from 'MWApiWrappe
 
 ### Class Methods
 
-#### 'put:in:'
+#### ´put:in:
 
 Translates the Dataset into a Json or multiple Jsons and reads the information provided into the instance of a given class. The function returns a list of instances of the provided class, as many as there are valid Json objects in the Dataset.
 
