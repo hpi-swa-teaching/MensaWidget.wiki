@@ -39,7 +39,7 @@ alternate:
 
 #### Schraders Bistro
 	
-	canteen_id = ???
+	canteen_id = 1792
 	
 alternate: 
 https://www.campus-kitchen-one.de/
