@@ -34,10 +34,6 @@ Translates the Dataset into a Json or multiple Jsons and reads the information p
 
 Sets a desired instance variable on any class instance from a dataset. If no data is provided for the given instance variable, `nil` ist the default value.
 
-#### 
-
-### Instance Methods
-
 ### Tests
 
 #### `testMWParserSetOnFromInvalidData`
@@ -66,8 +62,6 @@ It tests that the `MWParser` correctly returns a class instance with the values 
 
 #### `canteenDict`
 Returns a dictionary with canteen id strings as keys and corresponding canteen name strings as values.
-
-### Instance Methods
 
 #### `todaysMeals`
 Returns a Collection of CanteenObjects that are filled in with id, name, date and meals using the date of today and all in the dict, that is stored classside, canteenids. It works by unsing the MWParser and MWApiWrapper look there for more documentation.
