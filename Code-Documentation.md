@@ -133,7 +133,7 @@ The name is a String correlating to the provided name by the endpoint.
 
 The notes are an ordered collection of additional info provided by the endpoint.
 
-#### `prices'
+#### `prices`
 
 The prices are a JSON object storing the prices for students, employees, pupils and others provided by the endpoint.
 
