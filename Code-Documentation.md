@@ -63,8 +63,11 @@ It tests that the `MWParser` correctly returns a class instance with the values 
 #### `canteenDict`
 Returns a dictionary with canteen id strings as keys and corresponding canteen name strings as values.
 
-#### `todaysMeals`
+#### `getTodaysMeals`
 Returns a Collection of CanteenObjects that are filled in with id, name, date and meals using the date of today and all in the dict, that is stored classside, canteenids. It works by unsing the MWParser and MWApiWrapper look there for more documentation.
+
+#### `getMealsOn:`
+Returns a Collection of CanteenObjects that are filled in with id, name, date and meals using the date that is given to the function in the dict, that is stored classside, canteenids. It works by unsing the MWParser and MWApiWrapper look there for more documentation.
 
 ### Tests
 
