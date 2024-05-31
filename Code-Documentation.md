@@ -115,11 +115,27 @@ Tests that the Frame is not bigger initialy than the world it is in.
 
 ## MWMeals Documentation
 
-### Class Methods
+### Instance variables
 
-### Instance Methods
+#### `category`
 
-### Tests
+The category is a String correlating to the meal category provided by the endpoint.
+
+#### `id`
+
+The ID is a number correlating to the ID provided by the endpoint.
+
+#### `name`
+
+The name is a String correlating to the provided name by the endpoint.
+
+#### `notes`
+
+The notes are an ordered collection of additional info provided by the endpoint.
+
+#### `prices'
+
+The prices are a JSON object storing the prices for students, employees, pupils and others provided by the endpoint.
 
 ## MWCanteens Documentation
 
