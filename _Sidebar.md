@@ -19,13 +19,6 @@
 ## [📚 Knowledge Documentation](Knowledge-Documentation)
 - [📋 Documentation](Knowledge-Documentation#Documentation)
 - [🔗 API Endpoints](Knowledge-Documentation#API-Endpoints)
-  - [📄 Call Scheme](Knowledge-Documentation#Call-Scheme)
-  - [📞 Api Calls](Knowledge-Documentation#Api-Calls)
-  - **🏢 Outlets**
-    - [🥗 Mensa Griebnitzsee](Knowledge-Documentation#Mensa-Griebnitzsee)
-    - [☕ Ulfs Cafe](Knowledge-Documentation#Ulfs-Cafe)
-    - [🍽️ Campus Kitchen One](Knowledge-Documentation#Campus-Kitchen-One)
-    - [🍽️ Mensa Filmuni](Knowledge-Documentation#Filmuni)
 
 ## [📅 Working Documentation](Working-Documentation)
 - [📋 Documentation](Working-Documentation#Documentation)
