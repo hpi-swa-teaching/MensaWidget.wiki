@@ -17,7 +17,6 @@
 - [MWCanteens Documentation](Code-Documentation#MWCanteens-Documentation)
 
 ## [📚 Knowledge Documentation](Knowledge-Documentation)
-- [📋 Documentation](Knowledge-Documentation#Documentation)
 - [🔗 API Endpoints](Knowledge-Documentation#API-Endpoints)
 
 ## [📅 Working Documentation](Working-Documentation)
