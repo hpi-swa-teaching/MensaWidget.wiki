@@ -10,41 +10,11 @@
 
 ## [Code Documentation](Code-Documentation)
 - [MWApiWrapper Documentation](Code-Documentation#MWApiWrapper-Documentation)
-  - **Class Methods**
-    - [baseEndpoint](Code-Documentation#baseEndpoint)
-    - [mealsPostfix](Code-Documentation#mealsPostfix)
-  - **Instance Methods**
-    - [getMealsFrom:on:](Code-Documentation#getMealsFrom-on)
-  - **Tests**
-    - [testApiCallWithInvalidUrl](Code-Documentation#testApiCallWithInvalidUrl)
-    - [testApiCallWithValidUrl](Code-Documentation#testApiCallWithValidUrl)
 - [MWParser Documentation](Code-Documentation#MWParser-Documentation)
-  - **Class Methods**
-  - **Instance Methods**
-  - **Tests**
 - [MWDataGettingWrapper Documentation](Code-Documentation#MWDataGettingWrapper-Documentation)
-  - **Class Methods**
-  - **Instance Methods**
-  - **Tests**
 - [MWFrame Documentation](Code-Documentation#MWFrame-Documentation)
-  - **Instance Methods**
-    - [initialize](Code-Documentation#initialize)
-    - [createFrame](Code-Documentation#createFrame)
-    - [addText](Code-Documentation#addText)
-  - **Tests**
-    - [testContent](Code-Documentation#testContent)
-    - [testCorrectSubclass](Code-Documentation#testCorrectSubclass)
-    - [testCorrectTitle](Code-Documentation#testCorrectTitle)
-    - [testOpened](Code-Documentation#testOpened)
-    - [testSize](Code-Documentation#testSize)
 - [MWMeals Documentation](Code-Documentation#MWMeals-Documentation)
-  - **Class Methods**
-  - **Instance Methods**
-  - **Tests**
 - [MWCanteens Documentation](Code-Documentation#MWCanteens-Documentation)
-  - **Class Methods**
-  - **Instance Methods**
-  - **Tests**
 
 ## [Knowledge Documentation](Knowledge-Documentation)
 - [Documentation](Knowledge-Documentation#Documentation)
