@@ -9,12 +9,12 @@
 - [📋 Usage](MensaWidget#Usage)
 
 ## [📜 Code Documentation](Code-Documentation)
-- [📑 MWApiWrapper Documentation](Code-Documentation#MWApiWrapper-Documentation)
-- [📑 MWParser Documentation](Code-Documentation#MWParser-Documentation)
-- [📑 MWDataGettingWrapper Documentation](Code-Documentation#MWDataGettingWrapper-Documentation)
-- [📑 MWFrame Documentation](Code-Documentation#MWFrame-Documentation)
-- [📑 MWMeals Documentation](Code-Documentation#MWMeals-Documentation)
-- [📑 MWCanteens Documentation](Code-Documentation#MWCanteens-Documentation)
+- [MWApiWrapper Documentation](Code-Documentation#MWApiWrapper-Documentation)
+- [MWParser Documentation](Code-Documentation#MWParser-Documentation)
+- [MWDataGettingWrapper Documentation](Code-Documentation#MWDataGettingWrapper-Documentation)
+- [MWFrame Documentation](Code-Documentation#MWFrame-Documentation)
+- [MWMeals Documentation](Code-Documentation#MWMeals-Documentation)
+- [MWCanteens Documentation](Code-Documentation#MWCanteens-Documentation)
 
 ## [📚 Knowledge Documentation](Knowledge-Documentation)
 - [📋 Documentation](Knowledge-Documentation#Documentation)
