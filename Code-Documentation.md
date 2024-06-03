@@ -1,4 +1,3 @@
-# Code Documentation
 ## MWApiWrapper Documentation
 
 ### Class Methods
