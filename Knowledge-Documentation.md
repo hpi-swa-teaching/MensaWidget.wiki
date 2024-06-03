@@ -1,5 +1,3 @@
-# Documentation
-
 ## API Endpoints
 
 ### Call Scheme:
