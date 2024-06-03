@@ -1,5 +1,3 @@
-# Documentation
-
 ## Sprint 0 - Setup
 ## Sprint 1 - Coding
 ## Sprint 2 - Coding
