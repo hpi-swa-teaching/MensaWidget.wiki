@@ -1,6 +1,6 @@
 # Sidebar
 
-## [Home](Home)
+## [Home](README)
 
 ## [MensaWidget](MensaWidget)
 - [Welcome](MensaWidget#Welcome)
