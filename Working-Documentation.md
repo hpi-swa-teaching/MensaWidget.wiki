@@ -1,4 +1,8 @@
 ## Sprint 0 - Setup
+Goal of the sprint:
+What we accomplished during the sprint: 
+Where we had difficulties during the sprint:
+What we learned:
 ## Sprint 1 - Coding
 ## Sprint 2 - Coding
 ## Sprint 3 - Coding
