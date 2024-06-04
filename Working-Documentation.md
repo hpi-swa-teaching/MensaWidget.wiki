@@ -3,6 +3,8 @@ Goal of the sprint:
 
 What we accomplished during the sprint: 
 
+What worked well:
+
 Where we had difficulties during the sprint:
 
 What we learned:
