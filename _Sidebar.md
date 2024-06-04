@@ -20,7 +20,6 @@
 - [🔗 API Endpoints](Knowledge-Documentation#API-Endpoints)
 
 ## [📅 Working Documentation](Working-Documentation)
-- [📋 Documentation](Working-Documentation#Documentation)
 - [🚀 Sprint 0 - Setup](Working-Documentation#Sprint-0-Setup)
 - [💻 Sprint 1 - Coding](Working-Documentation#Sprint-1-Coding)
 - [💻 Sprint 2 - Coding](Working-Documentation#Sprint-2-Coding)
