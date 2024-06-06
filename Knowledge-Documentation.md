@@ -31,14 +31,17 @@ alternate:
 	
 	canteen_id = 1717
 
+alternate: 
+    https://www.campus-kitchen-one.de/
+
 #### Mensa Filmuni
 	
 	canteen_id = 1222
 
+alternate:
+     https://www.imensa.de/potsdam/mensa-filmuniversitaet/freitag.html
+
 #### Schraders Bistro
 	
 	canteen_id = 1792
-	
-alternate: 
-https://www.campus-kitchen-one.de/
 
