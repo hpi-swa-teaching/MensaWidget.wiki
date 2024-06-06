@@ -17,31 +17,29 @@ That API call returns mulible JSON objekts with the following key schema: `id, n
 	
 	canteen_id = 62
 	
-alternate:
-	https://swp.webspeiseplan.de/menu
+alternate: https://swp.webspeiseplan.de/menu
 
 #### Ulfs Cafe
 	
 	canteen_id = 112
 	
-alternate: 
-	https://www.ulfscafe.de/
+alternate: https://www.ulfscafe.de/
 
 #### Campus Kitchen One
 	
 	canteen_id = 1717
 
-alternate: 
-    https://www.campus-kitchen-one.de/
+alternate: https://www.campus-kitchen-one.de/
 
 #### Mensa Filmuni
 	
 	canteen_id = 1222
 
-alternate:
-     https://www.imensa.de/potsdam/mensa-filmuniversitaet/freitag.html
+alternate: https://www.imensa.de/potsdam/mensa-filmuniversitaet/freitag.html
 
 #### Schraders Bistro
 	
 	canteen_id = 1792
+
+alternate: https://ein-anderes-mahl.de/bistro-babelsberg/
 
