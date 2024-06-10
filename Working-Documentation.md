@@ -2,7 +2,7 @@
 **Goal of the sprint:** 
 We wanted to have squeak setup on all of our machines, find out which API to use and how and have our Github Repo with the Project in place.
 
-**What we accomplished during the sprint: **
+**What we accomplished during the sprint:**
 
 **What worked well:**
 
@@ -20,7 +20,7 @@ We talked about or views on the architecture and agreed on a architecture. Also 
 **What worked well:**
 We had a efficient way of working since we talked about architecture before hand and completed basicly what we set out to do.
 
-**Where we had difficulties during the sprint: **
+**Where we had difficulties during the sprint:**
 The Wrapper combining the functionality of the two other tickets was quite hard to implement since it had dependencies that werent there yet. Also we created overhead to the next sprint since we wanted a refined review system taking extra time.
 
 **What we learned:** 
