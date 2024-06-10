@@ -3,12 +3,16 @@
 We wanted to have squeak setup on all of our machines, find out which API to use and how and have our Github Repo with the Project in place.
 
 **What we accomplished during the sprint:**
+We found a API that we wanted to use and informed ourselfs about the endpoint and the structure of the returned JSON. We also talked about some code idiomes that we wanted to follow and generally code styling that all of us are on the same page. Also we talked about this github Repo and how we want to take care of it aas well as the workflow.
 
 **What worked well:**
+Everyone was set up and just few squeak issues followed and we all had a clear understanding of styling and workflow.
 
 **Where we had difficulties during the sprint:**
+During the sprint not so much but on hindsight we should have investigated the JSON a bit more so we could have been aware of some of the problems aleady and prevent them by including that info in our decision of the projects architecture.
 
 **What we learned:**
+We learned that for us a well kept github is important for all of us to check out the direction where we are going, what is going on currently and the state of everyone and mainly check on work others did also with the idea of becomming legacy code. Also we want to have a clear understanding what the ticket that we are currently working on intales and requires.
 
 ## Sprint 1 - Coding
 **Goal of the sprint:** 
@@ -31,16 +35,20 @@ Firstly we need to speed up our review process but most importantly we actually 
 Display the given data and have a scrollbar that goes along with it as well as a dockingbar item that can open that widget.
 
 **What we accomplished during the sprint:**
+We worked a long time on reviews from the last sprint and merging, etc. Meaning the time for the sprint was not as much as we anticipated. Still we managed to implement the data display inside of a scrollable Pane meaning we still reached our goal but left refinement and reviewing to the next sprint unfortunatly.
 
 **What worked well:** 
-The work went well since we smartly decided to implement the dummy beforehand to not again walk into the dependency issue.
+We smartly decided to implement the dummy beforehand to not again walk into the dependency issue. Also we did pair programming meaning going forward everyone kind of knew where their future tickets align and need to connect to and also everyone had a say in one of the most important design decisions.
 
 **Where we had difficulties during the sprint:**
+The display data was one ticket which meant that the people not working on it since they were kinda staled because it was our big focus on the sprint and they could only do minor little task which meant not as efficient work.
 
 **What we learned:**
+If we have a big ticket that concerns many people we need to have clear cuts beween the tickets that belong to the task and talk in the group what the best way of structuring them would be to avoid overlap and redundant work but also allow all people to work simultaneously.
 
 ## Sprint 3 - Coding
 **Goal of the sprint:**
+Firstly we needed to work on the overhead that had build up from the past sprints. Then do some bugfixing for minor issues and create a daynavigation that allows the user to change the day. Also we wanted a preference option that can toggle the dockingbar item. Add a euro sign that follows the price and make the text and positioning dependent on the scaling factor.
 
 **What we accomplished during the sprint:**
 
