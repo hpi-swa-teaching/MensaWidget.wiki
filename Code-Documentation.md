@@ -149,3 +149,19 @@ The date where the following meals for this canteen are available as a string in
 
 #### `meals`
 A OrderedCollection of meals that are available aat the specified day at this canteen.
+
+## MWColorTheme
+
+### Class Methodes
+
+#### `primaryColor`
+Returns a Color that is meant to be the primary color of the widget.
+
+#### `secondaryColor`
+Returns a Color that is meant to be the secondary color of the widget.
+
+#### `backgroundColor`
+Returns a Color that is meant to be the background color of the widget.
+
+#### `transparentColor`
+Returns a Color that is meant to be the transparent color of the widget.
