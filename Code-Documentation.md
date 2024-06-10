@@ -165,3 +165,14 @@ Returns a Color that is meant to be the background color of the widget.
 
 #### `transparentColor`
 Returns a Color that is meant to be the transparent color of the widget.
+
+## MWMenuBar Documentation
+
+### Instance Methodes
+
+#### `decreaseDate:`
+Given a Event stamming from a button click the date will be updated and the menus newly rendered for the previous day. Also the button will give visual feedback by changing color for that duration.
+
+#### `increaseDate:`
+Given a Event stamming from a button click the date will be updated and the menus newly rendered for the following day. Also the button will give visual feedback by changing color for that duration.
+
