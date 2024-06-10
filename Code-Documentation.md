@@ -150,7 +150,7 @@ The date where the following meals for this canteen are available as a string in
 #### `meals`
 A OrderedCollection of meals that are available aat the specified day at this canteen.
 
-## MWColorTheme
+## MWColorTheme Documentation
 
 ### Class Methodes
 
