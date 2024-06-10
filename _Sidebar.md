@@ -16,6 +16,7 @@
 - [MWMeals Documentation](Code-Documentation#MWMeals-Documentation)
 - [MWCanteens Documentation](Code-Documentation#MWCanteens-Documentation)
 - [MWColorTheme Documentation](Code-Documentation#MWColorTheme-Documentation)
+- [MWMenuBar Documentation](Code-Documentation#MWMenuBar-Documentation)
 
 ## [📚 Knowledge Documentation](Knowledge-Documentation)
 - [🔗 API Endpoints](Knowledge-Documentation#API-Endpoints)
