@@ -176,3 +176,6 @@ Given a Event stamming from a button click the date will be updated and the menu
 #### `increaseDate:`
 Given a Event stamming from a button click the date will be updated and the menus newly rendered for the following day. Also the button will give visual feedback by changing color for that duration.
 
+#### `updateDate`
+The date display that is showing the user its date will update to the date stored in the instance variable and also the target being the window the MenuBar belongs to will display the meals for the day being shown.
+
