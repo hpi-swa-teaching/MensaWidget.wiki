@@ -48,7 +48,7 @@ If we have a big ticket that concerns many people we need to have clear cuts bew
 
 ## Sprint 3 - Coding
 **Goal of the sprint:**
-Firstly we needed to work on the overhead that had build up from the past sprints. Then do some bugfixing for minor issues and create a daynavigation that allows the user to change the day. Also we wanted a preference option that can toggle the dockingbar item. Add a euro sign that follows the price and make the text and positioning dependent on the scaling factor.
+Firstly we needed to work on the overhead that had build up from the past sprints. Then do some bugfixing for minor issues and create a daynavigation that allows the user to change the day. Also we wanted a preference option that can toggle the dockingbar item. Add a euro sign that follows the price and make the text and positioning dependent on the scaling factor, as well as disabling any kind of scaling of the widget to prevent unwanted behaviour. This included removing the maximize button and disabling the halo resizing button.
 
 **What we accomplished during the sprint:**
 
