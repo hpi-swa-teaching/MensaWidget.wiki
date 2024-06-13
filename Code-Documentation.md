@@ -81,7 +81,7 @@ It test that all objects in the Collection returned by todaysMeals have data fil
 
 ### Instance Methods 
 
-#### `openMensaWidget`
+#### `initialize`
 
 This is a method that allows on instance creation assembling all the neccesary parts.
 
