@@ -79,6 +79,12 @@ It test that all objects in the Collection returned by todaysMeals have data fil
 
 ## MWFrame Documentation
 
+### Class Methods
+
+#### `register`
+
+This is a method that initializes the _Mensa Widget_ label in the Apps menu. It also opens the widget.
+
 ### Instance Methods 
 
 #### `initialize`
