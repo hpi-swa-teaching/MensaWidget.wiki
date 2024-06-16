@@ -185,3 +185,10 @@ Given an event stemming from a button click, the date will be updated, and the m
 #### `updateDate`
 The date display that shows the user its date will update to the date stored in the instance variable, and also, the target being the window the MenuBar belongs to, will display the meals for the day being shown.
 
+## MWMealCleaner Documentation
+
+### Class Methods
+
+#### `clean:`
+This method takes a Meal list as input and executes several cleanings for every meal in this list, according to hard-filtered errors within one meal.
+
