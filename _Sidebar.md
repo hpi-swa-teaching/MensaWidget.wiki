@@ -1,12 +1,10 @@
 # Sidebar
 
 ## [🏠 Home](Home)
-
-## [🔧 MensaWidget](MensaWidget)
-- [👋 Welcome](MensaWidget#Welcome)
-- [⬇️ Download](MensaWidget#Download)
-- [🔑 Activation](MensaWidget#Activation)
-- [📋 Usage](MensaWidget#Usage)
+- [👋 Welcome](Home#Welcome)
+- [⬇️ Download](Home#Download)
+- [🔑 Activation](Home#Activation)
+- [📋 Usage](Home#Usage)
 
 ## [🧭 Code Standard Guide](Code-Standard-Guide)
 ## [📜 Code Documentation](Code-Documentation)
