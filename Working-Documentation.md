@@ -68,12 +68,16 @@ We learned that the scope of one ticket might get extraordinarily bigger than ex
 For the upcoming sprint, we aim to achieve several important goals. First, we will create and practice a comprehensive project presentation to ensure clear and effective communication of our progress and objectives. Additionally, we will implement a toggle feature that allows users to easily switch between dinner and lunch options, enhancing the overall user experience. Handling network errors is another key focus, as we will implement robust error-handling mechanisms to improve the reliability and stability of our application. To maintain high-quality coding practices, we will standardize bracket code conventions across the codebase, ensuring consistency and readability. Furthermore, we will implement a feature that allows users to add their favorite foods, personalizing and enriching the user experience. Lastly, we will fix any existing alignment bugs to ensure a polished and professional interface. Another objective is to develop meal and canteen objects as morphic representations, improving the flexibility and functionality of these components within our application.
 
 **What we accomplished during the sprint:**
+During the sprint, we successfully accomplished all our goals. We created and practiced a comprehensive project presentation, implemented a toggle feature for switching between dinner and lunch options, and developed robust error-handling mechanisms for network errors. We standardized bracket code conventions across the codebase, added a feature for users to add their favorite foods, and fixed all existing alignment bugs. Additionally, we developed meal and canteen objects as morphic representations, enhancing the flexibility and functionality of these components.
 
 **What worked well:**
+Creating a PowerPoint presentation together worked pretty well. We also had no problems assigning the topics of the presentation to the speaker. 
 
 **Where we had difficulties during the sprint:**
+We aren't always able to decide uniformly which observation, slide, or diagram to include in our presentation.
 
 **What we learned:**
+We learned how to create a group presentation for presenting the process of software development.
 
 ## Sprint 5 - Coding
 **Goal of the sprint:**
