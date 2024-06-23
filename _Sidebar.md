@@ -8,6 +8,7 @@
 - [🔑 Activation](MensaWidget#Activation)
 - [📋 Usage](MensaWidget#Usage)
 - [Code Standard Guide] (MensaWidget#Code)
+- [📋 Usage](MensaWidget#Usage)
 
 ## [📜 Code Documentation](Code-Documentation)
 - [MWApiWrapper Documentation](Code-Documentation#MWApiWrapper-Documentation)
