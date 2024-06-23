@@ -44,22 +44,28 @@ We smartly decided to implement the dummy beforehand to not again walk into the 
 The display data was one ticket which meant that the people not working on it since they were kinda staled because it was our big focus on the sprint and they could only do minor little task which meant not as efficient work.
 
 **What we learned:**
-If we have a big ticket that concerns many people we need to have clear cuts beween the tickets that belong to the task and talk in the group what the best way of structuring them would be to avoid overlap and redundant work but also allow all people to work simultaneously.
+If we have a big ticket that concerns many people, we need to have clear cuts between the tickets that belong to the task and talk in the group what the best way of structuring them would be to avoid overlap and redundant work but also allow all people to work simultaneously.
 
 ## Sprint 3 - Coding
 **Goal of the sprint:**
-Firstly we needed to work on the overhead that had build up from the past sprints. Then do some bugfixing for minor issues and create a daynavigation that allows the user to change the day. Also we wanted a preference option that can toggle the dockingbar item. Add a euro sign that follows the price and make the text and positioning dependent on the scaling factor, as well as disabling any kind of scaling of the widget to prevent unwanted behaviour. This included removing the maximize button and disabling the halo resizing button.
+Firstly, we needed to work on the overhead that had built up from the past sprints. Then, do some bug fixing for minor issues and create a day navigation that allows the user to change the day. Also, we wanted a preference option that can toggle the dockingbar item. Add a euro sign that follows the price and make the text and position dependent on the scaling factor, as well as disable any kind of scaling of the widget to prevent unwanted behavior. This includes removing the maximize button and disabling the halo resizing button.
 
 **What we accomplished during the sprint:**
+We managed to implement a preference option that can toggle the dockingbar item. We added a euro sign that follows the price and made the text and position dependent on the scaling factor. We have actively enabled scaling because we found an easy way to do so and considered it nicer for the user.
 
 **What worked well:**
+The communication with the teaching chair worked very well. With their help we were able to easily implement the scaling of the widget.
 
 **Where we had difficulties during the sprint:**
+Adding the Euro sign was unexpectedly difficult because we needed to create an entirely new font. But when setting it as a fallback font, every character that the default font couldn't display defaulted to a Euro sign.
 
 **What we learned:**
+We learned that the scope of one ticket might get extraordinarily bigger than expected, as this happened with the seemingly easy ticket of adding the Euro font and the ticket for removing the resizing.
+
 
 ## Sprint 4 - Presentation
 **Goal of the sprint:**
+For the upcoming sprint, we aim to achieve several important goals. First, we will create and practice a comprehensive project presentation to ensure clear and effective communication of our progress and objectives. Additionally, we will implement a toggle feature that allows users to easily switch between dinner and lunch options, enhancing the overall user experience. Handling network errors is another key focus, as we will implement robust error-handling mechanisms to improve the reliability and stability of our application. To maintain high-quality coding practices, we will standardize bracket code conventions across the codebase, ensuring consistency and readability. Furthermore, we will implement a feature that allows users to add their favorite foods, personalizing and enriching the user experience. Lastly, we will fix any existing alignment bugs to ensure a polished and professional interface. Another objective is to develop meal and canteen objects as morphic representations, improving the flexibility and functionality of these components within our application.
 
 **What we accomplished during the sprint:**
 
