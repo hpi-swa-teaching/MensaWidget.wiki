@@ -1,5 +1,3 @@
-Code Standard Guide
-
 General Formatting Rules
 •	Finishing statements must not have a period at the end 
 •	Always insert a line break after method names
