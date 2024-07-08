@@ -10,7 +10,7 @@
 
 # IF Statement Guide
 - Use square brackets without gaps
-- after stating your condition do a line break followed by `ifCondition: [statement]`
+- after stating your condition do a line break followed by an indent and `ifCondition: [statement]`
 - an exception is made if only one condition is tested and the following statement is short enough, e.g.  `condition ifTrue: [statement]`
 
 # Return Statements
