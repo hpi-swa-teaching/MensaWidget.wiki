@@ -10,9 +10,8 @@
 
 # IF Statement Guide
 - Use square brackets without gaps
-- Square brackets start in the next line of the IF statement and end in the last line of the statement
-- The first command inside does not require a line break
-- Include a line break after the colon
+- after stating your condition do a line break followed by `ifCondition: [statement]`
+- an exception is made if only one condition is tested and the following statement is short enough, e.g. `condition ifTrue: [statement]`
 
 # Return Statements
 - Return should have a space between it and whatever it's returning
