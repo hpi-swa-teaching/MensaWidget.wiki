@@ -21,8 +21,8 @@
 - When using conditional returns, place the return inside the IF statement
 
 # Looping Guide
-- Follow the same guidelines as the IF statement (see above)
-- Include no space before variables in the loop
+- if the statement is short enough, it can be written in one line, e.g. `collection do: [each | each do]`
+- in case of multiple lines or a long statement, do a linebreak and indent after "|"
 
 # Naming Conventions
 - Method and variable names should be clear and meaningful
