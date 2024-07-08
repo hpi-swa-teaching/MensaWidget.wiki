@@ -37,3 +37,6 @@
 
 # Accessors
 - Utilize accessors when calling variables within the class, not the variables themselves
+
+# Brackets
+- brackets always open and close on the same line and without whitespace before and after the statement(s) they're guarding
