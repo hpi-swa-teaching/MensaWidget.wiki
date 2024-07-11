@@ -8,7 +8,7 @@ Returns the base URL for the OpenMensa API.
 #### `mealsPostfix`
 Returns the postfix URL for fetching meals, with placeholders for canteen ID and date.
 
-### `locationPostfix`
+#### `locationPostfix`
 Returns a postfix for a URL to get all canteens within the area of coordinates, which includes placeholders for longitude, latitude, and a radius.
 
 
