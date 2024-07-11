@@ -8,8 +8,16 @@ Returns the base URL for the OpenMensa API.
 #### `mealsPostfix`
 Returns the postfix URL for fetching meals, with placeholders for canteen ID and date.
 
+### `locationPostfix`
+Returns a postfix for a URL to get all canteens within the area of coordinates, which includes placeholders for longitude, latitude, and a radius.
+
+
 #### `getMealsFrom:on:using:`
 This function fetches the meals from `openmensa.org` for a specified canteen on a specified date using a specified endpoint. Both parameters should be strings, and the date needs to be formatted as 'YYYY-MM-DD'. The endpoint should be a class, e.g. `WebClient`. The return type is a JSON string.
+
+#### `getOutletDictFrom:and:andRadius:`
+This function fetches all canteens within the radius of the coordinates from `openmensa.org`. All parameters should be strings. The return type is a Json.
+
 
 ### Tests
 
@@ -18,6 +26,9 @@ Tests the API call with an invalid URL. Asserts that the response is empty or a 
 
 #### `testApiCallWithValidUrl`
 Tests the API call with a valid URL. Asserts that the response from 'MWApiWrapper' matches the expected content from the unwrapped call or a network error occurred.
+
+#### `testApiCallWithoutNetwork`
+This version ensures that the terminology and capitalization are consistent and correct, and it clarifies the purpose of the test.
 
 ## MWParser Documentation
 
@@ -57,6 +68,12 @@ It tests that the `MWParser` correctly returns a class instance with the values 
 
 ### Class Methods
 
+#### `hpiLatitude, hpiLongitude, hpiRadius `
+Return the coordinates of the HPI values for latitude, longitude, and radius. 
+
+#### `initialLatitude, initialLongitude, initialRadius`
+Return the most recently selected values for latitude, longitude, and radius by the user. If the user has never set these values, they default to the coordinates of the HPI.
+
 #### `canteenDict`
 Returns a dictionary with canteen ID strings as keys and corresponding canteen name strings as values.
 
@@ -65,6 +82,15 @@ Returns a Collection of CanteenObjects filled in with id, name, date, and meals 
 
 #### `getMealsOn:`
 Returns a Collection of CanteenObjects filled in with id, name, date and meals using the date that is given to the function in the dict, that is stored classside, canteenids. It works by unsing the MWParser and MWApiWrapper look there for more documentation.
+
+#### `requestUserInput`
+Requests User Input for latitude, longitude, and radius via a Popup window.
+
+#### `switchLocation`
+Switches the canteen dictionary to the current canteens in the area of the specified latitude, longitude, and radius.
+
+#### `switchToDefaultLocation`
+Switches the canteen dictionary to the canteens in the area of HPI.
 
 ### Tests
 
@@ -76,6 +102,9 @@ It tests that all objects in the Collection returned by todaysMeals are of the M
 
 #### `testCollectionValues`
 It tests that all objects in the Collection returned by todaysMeals have data filled in, and no field is nil.
+
+#### `testEmptyCanteen`
+It tests that the Wrapper correctly handles an empty canteen dictionary.
 
 ## MWFrame Documentation
 
