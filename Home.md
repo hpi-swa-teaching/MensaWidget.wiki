@@ -22,3 +22,7 @@ After successfully opening the MensaWidget, select a day via the arrow keys or c
 Choose your food option and if you enjoyed it, give it a star.
 This will remind you that you liked this meal, should it ever be offered again.
 Should you also want to see the prices for a diffrent group than the one you configured you can repeat the procedure by clicking on the price group name in the menubar. Be careful tho this new setting will also be stored and from there on you will see prices for that sprecified group.
+
+If you want to see meals from somewhere else then click on the BurgerIcon and Other Cities or open it with MWFrame newWithLocationSwitch in a workspace. Then you will see three PopUps one after the other asking you for latitude and longittude coordinates (must be in Germany) and a radius in km's. After that it will check all known outlets in that area and open the widget with all of them. After that its the same procedure as written above.
+
+Enjoy :)
