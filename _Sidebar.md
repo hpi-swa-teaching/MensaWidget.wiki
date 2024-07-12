@@ -7,15 +7,6 @@
 - [📋 Usage](Home#Usage)
 
 ## [🧭 Code Standard Guide](Code-Standard-Guide)
-## [📜 Code Documentation](Code-Documentation)
-- [MWApiWrapper Documentation](Code-Documentation#MWApiWrapper-Documentation)
-- [MWParser Documentation](Code-Documentation#MWParser-Documentation)
-- [MWDataGettingWrapper Documentation](Code-Documentation#MWDataGettingWrapper-Documentation)
-- [MWFrame Documentation](Code-Documentation#MWFrame-Documentation)
-- [MWMeals Documentation](Code-Documentation#MWMeals-Documentation)
-- [MWCanteens Documentation](Code-Documentation#MWCanteens-Documentation)
-- [MWColorTheme Documentation](Code-Documentation#MWColorTheme-Documentation)
-- [MWMenuBar Documentation](Code-Documentation#MWMenuBar-Documentation)
 
 ## [📚 Knowledge Documentation](Knowledge-Documentation)
 - [🔗 API Endpoints](Knowledge-Documentation#API-Endpoints)
@@ -30,3 +21,5 @@
 - [💻 Sprint 6 - Coding](Working-Documentation#Sprint-6-Coding)
 - [💻 Sprint 7 - Coding](Working-Documentation#Sprint-7-Coding)
 - [🏁 Sprint 8 - Final](Working-Documentation#Sprint-8-Final)
+
+## [📜 [discontinued] Code Documentation]([discontinued]-Code-Documentation)
