@@ -1,5 +1,5 @@
 ***
-**In this section you find short explanations for methods provided by classes and their instances, that are supposed to be used by developers.**
+**In this section you find short explanations for methods provided by classes and their instances, that are supposed to be used by developers. For further reference, refer to the code.**
 ***
 ## MWApiWrapper Documentation
 
