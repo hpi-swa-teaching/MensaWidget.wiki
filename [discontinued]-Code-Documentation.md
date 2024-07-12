@@ -1,5 +1,6 @@
 ## MWApiWrapper Documentation
-###### This section was discontinued based on feedback from the SWT chair.
+***
+#### This section was discontinued based on feedback from the SWT chair.
 ***
 
 ### Class Methods
