@@ -1,5 +1,5 @@
 ***
-#### In this section you find short explanations for methods provided by classes and their instances, that are supposed to be used by developers.
+In this section you find short explanations for methods provided by classes and their instances, that are supposed to be used by developers.
 ***
 ## MWApiWrapper Documentation
 
@@ -34,37 +34,13 @@ Returns a prebuilt instance of the `MWCanteen` where all attributes have been se
 
 Returns a prebuilt version of the `MWCanteen` instance.
 
-## MWFavorites
+## MWConfiguration Documentation
 
 ### Class methods
 
-#### `toggleLike:`
+#### `getPopUp`
 
-Likes or unlikes a meal based on a given event.
-
-## MWParser Documentation
-
-### Class Methods
-
-#### `put:in:`
-
-Translates the Dataset that is input as a String into a Json or multiple Jsons and reads the information provided into instances of a given class. The function returns a list of instances of the provided class, as many as there are valid JSON objects in the Dataset.
-
-#### `putJSON:in:`
-
-Translates a Dataset that is input as a JSON into instances of the given class. The function returns a list of instances of the provided class, as many as there are valid JSON objects in the Dataset.
-
-#### `set:on:from:`
-
-Sets a desired instance variable on any class instance from a dataset. If no data is provided for the given instance variable, `nil` is the default value.
-
-#### `transformToDict`
-
-Translates a Dataset that is input as a String into a Dictionary.
-
-#### `transformJSONToDict`
-
-Translates a Dataset that is input as a JSON into a Dictionary.
+Returns the PopUp for choosing the priceGroup.
 
 ## MWDataGettingWrapper Documentation
 
@@ -93,6 +69,14 @@ Switches the canteen dictionary to the current canteens in the area of the speci
 
 #### `switchToDefaultLocation`
 Switches the canteen dictionary to the canteens in the area of HPI.
+
+## MWFavorites
+
+### Class methods
+
+#### `toggleLike:`
+
+Likes or unlikes a meal based on a given event.
 
 ## MWFrame Documentation
 
@@ -142,13 +126,13 @@ Updates the price across all instances of the `MWMeal`.
 
 Returns the prebuilt version of the `MWMeal` instance.
 
-## MWConfiguration Documentation
+## MWMealCleaner Documentation
 
-### Class methods
+### Class Methods
 
-#### `getPopUp`
+#### `clean:`
 
-Returns the PopUp for choosing the priceGroup.
+Takes in a list of `MWMeal` instances and polishes them in regards to the specific faults of the OpenMensa data.
 
 ## MWMenuBar Documentation
 
@@ -166,13 +150,26 @@ Decreases the Date by 1 and tells the associated `MWFrame` instance to update ac
 
 Switches the time and tells the associated `MWFrame` instance to update accordingly.
 
-## MWMealCleaner Documentation
+## MWParser Documentation
 
 ### Class Methods
 
-#### `clean:`
+#### `put:in:`
 
-Takes in a list of `MWMeal` instances and polishes them in regards to the specific faults of the OpenMensa data.
+Translates the Dataset that is input as a String into a Json or multiple Jsons and reads the information provided into instances of a given class. The function returns a list of instances of the provided class, as many as there are valid JSON objects in the Dataset.
 
+#### `putJSON:in:`
 
+Translates a Dataset that is input as a JSON into instances of the given class. The function returns a list of instances of the provided class, as many as there are valid JSON objects in the Dataset.
 
+#### `set:on:from:`
+
+Sets a desired instance variable on any class instance from a dataset. If no data is provided for the given instance variable, `nil` is the default value.
+
+#### `transformToDict`
+
+Translates a Dataset that is input as a String into a Dictionary.
+
+#### `transformJSONToDict`
+
+Translates a Dataset that is input as a JSON into a Dictionary.
