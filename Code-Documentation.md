@@ -14,6 +14,26 @@ Returns the postfix URL for fetching meals, with placeholders for canteen ID and
 #### `locationPostfix`
 Returns a postfix for a URL to get all canteens within the area of coordinates, which includes placeholders for longitude, latitude, and a radius.
 
+#### `getMealsFrom:on:using:`
+This function fetches the meals from `openmensa.org` for a specified canteen on a specified date using a specified endpoint. Both parameters should be strings, and the date needs to be formatted as 'YYYY-MM-DD'. The endpoint should be a class, e.g. `WebClient`. The return type is a JSON string.
+
+#### `getOutletDictFrom:and:andRadius:`
+This function fetches all canteens within the radius of the coordinates from `openmensa.org`. All parameters should be strings. The return type is a Json.
+
+## MWCanteen Documentation
+
+### Class methods
+
+#### `newWithId:Name:Date:Meals:`
+
+Returns a prebuilt instance of the `MWCanteen` where all attributes have been set according to the parameters.
+
+### Instance methods
+
+#### `build`
+
+Returns a prebuilt version of the `MWCanteen` instance.
+
 ## MWFavorites
 
 ### Class methods
@@ -21,12 +41,6 @@ Returns a postfix for a URL to get all canteens within the area of coordinates, 
 #### `toggleLike:`
 
 Likes or unlikes a meal based on a given event.
-
-#### `getMealsFrom:on:using:`
-This function fetches the meals from `openmensa.org` for a specified canteen on a specified date using a specified endpoint. Both parameters should be strings, and the date needs to be formatted as 'YYYY-MM-DD'. The endpoint should be a class, e.g. `WebClient`. The return type is a JSON string.
-
-#### `getOutletDictFrom:and:andRadius:`
-This function fetches all canteens within the radius of the coordinates from `openmensa.org`. All parameters should be strings. The return type is a Json.
 
 ## MWParser Documentation
 
@@ -127,20 +141,6 @@ Updates the price across all instances of the `MWMeal`.
 #### `build`
 
 Returns the prebuilt version of the `MWMeal` instance.
-
-## MWCanteen Documentation
-
-### Class methods
-
-#### `newWithId:Name:Date:Meals:`
-
-Returns a prebuilt instance of the `MWCanteen` where all attributes have been set according to the parameters.
-
-### Instance methods
-
-#### `build`
-
-Returns a prebuilt version of the `MWCanteen` instance.
 
 ## MWConfiguration Documentation
 
