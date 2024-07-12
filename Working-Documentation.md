@@ -65,28 +65,32 @@ We learned that the scope of one ticket might get extraordinarily bigger than ex
 
 ## Sprint 4 - Presentation
 **Goal of the sprint:**
-For the upcoming sprint, we aim to achieve several important goals. First, we will create and practice a comprehensive project presentation to ensure clear and effective communication of our progress and objectives. Additionally, we will implement a toggle feature that allows users to easily switch between dinner and lunch options, enhancing the overall user experience. Handling network errors is another key focus, as we will implement robust error-handling mechanisms to improve the reliability and stability of our application. To maintain high-quality coding practices, we will standardize bracket code conventions across the codebase, ensuring consistency and readability. Furthermore, we will implement a feature that allows users to add their favorite foods, personalizing and enriching the user experience. Lastly, we will fix any existing alignment bugs to ensure a polished and professional interface. Another objective is to develop meal and canteen objects as morphic representations, improving the flexibility and functionality of these components within our application.
+For the upcoming sprint, we aim to achieve several important goals. First, we will create and practice a comprehensive project presentation to ensure clear and effective communication of our progress and objectives. Additionally, we will implement a toggle feature that allows users to easily switch between dinner and lunch options, enhancing the overall user experience. Handling network errors is another key focus, as we will implement robust error-handling mechanisms to improve the reliability and stability of our application. To maintain high-quality coding practices, we will standardize bracket code conventions across the codebase, ensuring consistency and readability. Lastly, we will fix any existing alignment bugs to ensure a polished and professional interface.
 
 **What we accomplished during the sprint:**
-During the sprint, we successfully accomplished all our goals. We created and practiced a comprehensive project presentation, implemented a toggle feature for switching between dinner and lunch options, and developed robust error-handling mechanisms for network errors. We standardized bracket code conventions across the codebase, added a feature for users to add their favorite foods, and fixed all existing alignment bugs. Additionally, we developed meal and canteen objects as morphic representations, enhancing the flexibility and functionality of these components.
+During the sprint, we successfully accomplished all our goals. We created and practiced a comprehensive project presentation, implemented a toggle feature for switching between dinner and lunch options, and developed robust error-handling mechanisms for network errors. We standardized bracket code conventions across the codebase and fixed all existing alignment bugs.
 
 **What worked well:**
 Creating a PowerPoint presentation together worked pretty well. We also had no problems assigning the topics of the presentation to the speaker. 
 
 **Where we had difficulties during the sprint:**
-We aren't always able to decide uniformly which observation, slide, or diagram to include in our presentation.
+We aren't always able to decide uniformly which observation, slide, or diagram to include in our presentation. Also we overshot for the dimensions of the presentation doing more work than neccessary and having to cut back eventually.
 
 **What we learned:**
-We learned how to create a group presentation for presenting the process of software development.
+We learned how to create a group presentation for presenting the process of software development. Also we looked deper into diffrent ways of error handling in our environment and also what could cause them.
 
 ## Sprint 5 - Coding
 **Goal of the sprint:**
+The goal of the current software engineering sprint is to finalize the presentation for our upcoming tutor meeting, ensuring that all key points and visuals are polished and ready. Additionally, the team will focus on minor bug fixes to improve the overall stability and performance of the application. A crucial feature to be integrated during this sprint is the "Food Favourites" functionality, which will allow users to save and easily access their preferred food items, enhancing the user experience and personalization aspects of our software.
 
 **What we accomplished during the sprint:**
+We were able to achive all of our sprint goals and held the presentation in this week.
 
 **What worked well:**
+In this sprint, the implementation of the "Food Favourites" feature was completed smoothly, with the team successfully integrating it into the application without major issues. The polishing of the presentation also went exceptionally well, resulting in a professional and engaging final product. Additionally, the collaboration and communication within the team were outstanding, contributing to the overall efficiency and success of the sprint.
 
 **Where we had difficulties during the sprint:**
+We encountered difficulties with the presentation, as it did not go as smoothly as planned, causing some setbacks. The unexpected challenges with the presentation consumed more time than anticipated, leaving us with less time for actual coding tasks. Consequently, this time crunch affected our ability to address some other issues.
 
 **What we learned:**
 
