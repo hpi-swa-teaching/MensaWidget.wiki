@@ -1,7 +1,7 @@
 # MensaWidget
 ## Welcome
 
-This is a Mensa Widget that allows users seeing the lunch options from different outlets on the Uni Campus Griebnitzsee, inside the sqeak environment.
+This is a Mensa Widget that allows users seeing the lunch options from different outlets on the Uni Campus Griebnitzsee or all other outlets that are visible in openMensa, inside the sqeak environment.
 
 ## Download
 Make sure you have a squeak image installed.
