@@ -70,7 +70,7 @@ Switches the canteen dictionary to the current canteens in the area of the speci
 #### `switchToDefaultLocation`
 Switches the canteen dictionary to the canteens in the area of HPI.
 
-## MWFavorites
+## MWFavorites Documentation
 
 ### Class methods
 
