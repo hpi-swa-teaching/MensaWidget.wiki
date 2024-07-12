@@ -1,4 +1,4 @@
-# # General Formatting Rules
+# General Formatting Rules
 - Finishing statements must not have a period at the end
 - Always insert a line break after method names
 - Add a line break after declaring temporary variables
