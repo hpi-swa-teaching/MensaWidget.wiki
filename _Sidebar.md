@@ -22,4 +22,4 @@
 - [💻 Sprint 7 - Coding](Working-Documentation#Sprint-7-Coding)
 - [🏁 Sprint 8 - Final](Working-Documentation#Sprint-8-Final)
 
-## [📜 [discontinued] Code Documentation]([discontinued]-Code-Documentation)
+## [📜 Code Documentation]([discontinued]-Code-Documentation)
