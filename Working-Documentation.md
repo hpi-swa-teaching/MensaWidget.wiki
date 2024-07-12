@@ -81,7 +81,7 @@ We learned how to create a group presentation for presenting the process of soft
 
 ## Sprint 5 - Coding
 **Goal of the sprint:**
-The goal of the current software engineering sprint is to finalize the presentation for our upcoming tutor meeting, ensuring that all key points and visuals are polished and ready. Additionally, the team will focus on minor bug fixes to improve the overall stability and performance of the application. A crucial feature to be integrated during this sprint is the "Food Favourites" functionality, which will allow users to save and easily access their preferred food items, enhancing the user experience and personalization aspects of our software.
+The goal of the current software engineering sprint is to finalize the presentation for our upcoming tutor meeting, ensuring that all key points and visuals are polished and ready. Additionally, the team will focus on minor bug fixes to improve the overall stability and performance of the application. A crucial feature to be integrated during this sprint is the "Food Favourites" functionality, which will allow users to save and easily access their preferred food items, enhancing the user experience and personalization aspects of our software. Also we changes some classes to morphs to better display them and have more sensical dependencies.
 
 **What we accomplished during the sprint:**
 We were able to achive all of our sprint goals and held the presentation in this week.
@@ -90,40 +90,56 @@ We were able to achive all of our sprint goals and held the presentation in thi
 In this sprint, the implementation of the "Food Favourites" feature was completed smoothly, with the team successfully integrating it into the application without major issues. The polishing of the presentation also went exceptionally well, resulting in a professional and engaging final product. Additionally, the collaboration and communication within the team were outstanding, contributing to the overall efficiency and success of the sprint.
 
 **Where we had difficulties during the sprint:**
-We encountered difficulties with the presentation, as it did not go as smoothly as planned, causing some setbacks. The unexpected challenges with the presentation consumed more time than anticipated, leaving us with less time for actual coding tasks. Consequently, this time crunch affected our ability to address some other issues.
+We encountered difficulties with the presentation, as it did not go as smoothly as planned, causing some setbacks. The unexpected challenges with the presentation consumed more time than anticipated, leaving us with less time for actual coding tasks. Consequently, this time crunch affected our ability to address some other issues. Also we weren't able to portray the full potential and benefits of our process.
 
 **What we learned:**
+We have learned that certain parts of our process were surprisingly more susceptible to criticism, highlighting areas for improvement. Additionally, we realized that having too many slides in the presentation diluted our key messages and overwhelmed the audience.
 
 ## Sprint 6 - Coding
 **Goal of the sprint:**
+The goal of the upcoming sprint is to enhance our application's functionality and scalability. We will focus on implementing a setup screen to streamline the initial user experience, along with integrating price settings to allow users to customize their preferences. Additionally, we will begin the foundational work on the backend to support the inclusion of other cities in our widget, expanding the app's geographical reach and usability.
 
 **What we accomplished during the sprint:**
+During this sprint, we successfully implemented the setup screen, providing users with a smoother and more intuitive initial experience. We also integrated the price settings feature, allowing users to customize their preferences effectively. Furthermore, we laid the groundwork for the backend to support the inclusion of other cities in our widget, marking a significant step towards expanding the app's geographical capabilities.
 
 **What worked well:**
+What went well in this sprint was the effective communication with the customer, which helped clarify the project scope and ensure alignment with their expectations. Additionally, our strategy of splitting the tickets to work in parallel significantly boosted our productivity and allowed us to meet our goals efficiently.
 
 **Where we had difficulties during the sprint:**
+What did not go well in this sprint was the uncertainty regarding the overall look of the User Interface, which caused delays and required additional revisions. Moreover, the effort we put into achieving a simple design was more time-consuming than anticipated, impacting our ability to complete other planned tasks.
 
 **What we learned:**
+We learned the importance of effectively incorporating feedback from presentations and customer input to refine our development process and meet expectations more accurately. Additionally, we gained valuable insights into properly integrating XP practices, which enhanced our collaboration and efficiency in future sprints.
 
 ## Sprint 7 - Coding
 **Goal of the sprint:**
+The goal of the upcoming sprint is to enhance the reliability and functionality of our application. We will adapt our tests to cover the new features and changes, ensuring robust quality assurance. Additionally, the sprint will focus on fixing existing bugs and completing the implementation of the city-switching functionality, enabling users to seamlessly switch between different cities within the app.
 
 **What we accomplished during the sprint:**
+We were able to achive all of our sprint goals and to be in time and had a short review time.
 
 **What worked well:**
+What went well in this sprint was the merging process, which was smooth and efficient due to our well-structured reviewing process. The review process itself was highly effective, benefiting from the improvements and lessons learned in previous sprints. This structured approach ensured that changes were seamlessly integrated and maintained high-quality standards across the codebase.
 
 **Where we had difficulties during the sprint:**
+Because of our well-structured reviewing process, there were no major difficulties.
 
 **What we learned:**
+Generally time spend in the beginning, concerning our process, payed out in the end and saved us lots of time.
 
 ## Sprint 8 - Final
 **Goal of the sprint:**
+The goal of the upcoming sprint is to finalize our project for submission and evaluation, ensuring all features and requirements are fully implemented and functional. We will also focus on updating our GitHub repository and wiki to provide comprehensive documentation, making sure the project is well-documented and easy to maintain for future developers. By ensuring our codebase and documentation are up-to-date and well-organized, we aim to leave a robust legacy for the project.
 
 **What we accomplished during the sprint:**
+We finished our project.
 
 **What worked well:**
+What went well in this sprint was that we finished our tasks on time and even had some time remaining for additional polishing and verification.
 
 **Where we had difficulties during the sprint:**
+What didn't go well in this sprint was the uncertainty about whether to prioritize the exam or the code, which led to us not fully focusing on the coding tasks.
 
 **What we learned:**
+We learned that we should sometimes focus more on the process rather than just on the code to ensure a more structured and efficient workflow.
 
