@@ -14,6 +14,14 @@ Returns the postfix URL for fetching meals, with placeholders for canteen ID and
 #### `locationPostfix`
 Returns a postfix for a URL to get all canteens within the area of coordinates, which includes placeholders for longitude, latitude, and a radius.
 
+## MWFavorites
+
+### Class methods
+
+#### `toggleLike:`
+
+Likes or unlikes a meal based on a given event.
+
 #### `getMealsFrom:on:using:`
 This function fetches the meals from `openmensa.org` for a specified canteen on a specified date using a specified endpoint. Both parameters should be strings, and the date needs to be formatted as 'YYYY-MM-DD'. The endpoint should be a class, e.g. `WebClient`. The return type is a JSON string.
 
